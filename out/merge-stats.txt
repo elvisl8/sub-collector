@@ -1,1 +1,1 @@
-sources=90 v2ray_nodes=200 clash_proxies=200 dup_removed=44167 ss_dropped=14812 bad_skipped=197 clash_bad=0 endpoints=9830 alive_endpoints=7272 dead_dropped=2660 unchecked_udp=1315 real_tested=1200 real_passed=459 real_bad=0
+sources=76 v2ray_nodes=200 clash_proxies=200 dup_removed=33102 ss_dropped=12784 bad_skipped=385 clash_bad=0 endpoints=6875 alive_endpoints=5107 dead_dropped=1859 unchecked_udp=684 real_tested=1200 real_passed=514 real_bad=0
